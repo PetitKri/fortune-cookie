@@ -1,0 +1,91 @@
+body{
+    background-image: url(fortune\ cookie.png);
+    background-position:center 5%;
+    background-color: black;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60vh;
+}
+
+#btn{
+    background-color: black;
+    color: white;
+    font-size: 32px;
+    border: none;
+    font-family: "Exile", system-ui;
+    position: fixed;
+    border-radius: 30px;
+}
+
+#par{
+    font-family: "Ancizar Sans", sans-serif;
+    margin-top: 400px;
+    color: black;
+    font-size: 30px;
+    width: 36%;
+    text-align: center;
+}
+
+#btn:hover {
+    background-color: #efc171; 
+}
+
+@media all and (max-width:1200px){
+
+    .container{
+        height: 35vh; 
+    }
+    #par{
+        font-size: 20px;
+        margin-top: 250px;
+    }
+  }
+
+@media all and (max-width:992px){
+
+    .container{
+        height: 25vh;
+    }
+    #btn{
+        font-size: 20px;
+    }
+    #par{
+        font-size: 20px;
+        margin-top: 250px;
+    }
+} 
+
+@media all and (max-width:768px){
+
+    .container{
+        height: 20vh;
+    }
+    #btn{
+        font-size: 15px;
+    }
+    #par{
+        font-size: 15px;
+        margin-top: 150px;
+    }
+} 
+
+@media all and (max-width:576px){
+
+    .container{
+        height: 15vh;
+    }
+    #btn{
+        font-size: 10px;
+    }
+    #par{
+        font-size: 10px;
+        margin-top: 120px;
+    }
+
+} 
